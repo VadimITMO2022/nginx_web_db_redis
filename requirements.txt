@@ -1,0 +1,8 @@
+dash
+numpy
+SQLAlchemy
+pandas
+dotenv
+psycopg2-binary
+gunicorn
+redis
