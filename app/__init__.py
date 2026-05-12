@@ -22,7 +22,7 @@ def get_visits():
 
 def serve_layout():
     return html.Div([
-        html.H1("Hello!!!"),
+        html.H1("Hello!!! How are you? I am fine!"),
         html.P([
             html.B("Visits: "),
             html.Span(str(get_visits())) # Теперь вызывается при каждом обновлении
