@@ -1,8 +1,8 @@
 services:
 
   web:
-    build:
-    image: web:latest
+    build: .              # Указывает Docker собирать образ из Dockerfile в текущей папке
+    image: web:latest     # Имя и тег, которые присвоятся собранному образу
     container_name: python
     restart: always
 
